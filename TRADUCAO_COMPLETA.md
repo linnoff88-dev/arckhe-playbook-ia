@@ -195,8 +195,8 @@ dist/assets/index-DsyMIgFu.js   531.47 kB │ gzip: 178.90 kB
 
 ## 📱 URLs
 
-- **Repositório:** https://github.com/inematds/Playbook-IA
-- **GitHub Pages:** https://inematds.github.io/Playbook-IA/
+- **Repositório:** https://github.com/linnoff88-dev/Playbook-IA
+- **GitHub Pages:** https://linnoff88-dev.github.io/arckhe-/
 - **Branch:** main
 
 ---
@@ -206,7 +206,7 @@ dist/assets/index-DsyMIgFu.js   531.47 kB │ gzip: 178.90 kB
 ### Para Desenvolvedores
 ```bash
 # Clonar repositório
-git clone git@github.com:inematds/Playbook-IA.git
+git clone git@github.com:linnoff88-dev/Playbook-IA.git
 cd Playbook-IA
 
 # Instalar dependências
@@ -223,7 +223,7 @@ npm run preview
 ```
 
 ### Para Usuários Finais
-Acesse: **https://inematds.github.io/Playbook-IA/**
+Acesse: **https://linnoff88-dev.github.io/arckhe-/**
 
 ---
 
