@@ -94,7 +94,7 @@ const LoomVideoPlayer = ({ videoUrl, title = "Vídeo do Capítulo", onVideoWatch
     return (
       <div className="bg-silver-100 rounded-lg p-8 text-center">
         <i className="fas fa-exclamation-triangle text-silver-400 text-3xl mb-4"></i>
-        <p className="text-silver-600">URL do vídeo não disponível</p>
+        <p className="text-silver-600">URL do vídeo nêo disponível</p>
       </div>
     );
   }

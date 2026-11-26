@@ -1,4 +1,4 @@
-# Progresso da Tradução para Português (PT-BR)
+# Progresso da Traduçêo para Português (PT-BR)
 
 ## ✅ Concluído (48% - 2.548 linhas)
 
@@ -19,7 +19,7 @@
 
 - ✅ `src/components/Navigation.jsx` - 100% traduzido
   - Título do app
-  - Botões de navegação
+  - Botões de navegaçêo
   - Modo escuro/claro
   - Modo foco
   - Exportar progresso
@@ -57,15 +57,15 @@
 - [ ] `src/utils/storage.ts` - Achievements e mensagens
 - [ ] `src/utils/aiCoach.ts` - Contextos e prompts
 
-### Lote 6: Documentação (~500 linhas)
+### Lote 6: Documentaçêo (~500 linhas)
 - [ ] `README.md`
 - [ ] `CLAUDE.md`
 - [ ] `package.json` - description
 
 ### Lote 7: Testes e Deploy
 - [ ] Build local: `npm run build`
-- [ ] Testar navegação completa
-- [ ] Verificar formatação markdown
+- [ ] Testar navegaçêo completa
+- [ ] Verificar formataçêo markdown
 - [ ] Testar exercícios e quizzes
 - [ ] Commit final
 - [ ] Deploy no GitHub Pages
@@ -85,10 +85,10 @@
 
 ---
 
-## 🚀 Estratégia de Conclusão
+## 🚀 Estratégia de Conclusêo
 
-### Opção 1: Tradução Manual por IA (Recomendado)
-Usar ferramenta de tradução por IA (DeepL, ChatGPT, Claude) em lotes:
+### Opçêo 1: Traduçêo Manual por IA (Recomendado)
+Usar ferramenta de traduçêo por IA (DeepL, ChatGPT, Claude) em lotes:
 - Copiar seções do fullChapters.js (500 linhas por vez)
 - Traduzir com prompt específico
 - Colar de volta no arquivo
@@ -100,28 +100,28 @@ Traduza este trecho de código JavaScript para português brasileiro.
 
 REGRAS:
 - Mantenha estrutura JavaScript exata
-- NÃO traduza: IDs, keys de objetos, nomes de ferramentas
+- NêO traduza: IDs, keys de objetos, nomes de ferramentas
 - Traduza: títulos, conteúdo, strings
-- Mantenha markdown, emojis, formatação
+- Mantenha markdown, emojis, formataçêo
 - Termos técnicos: AI→IA, Consulting→Consultoria
 - Nomes próprios: manter em inglês
 ```
 
-### Opção 2: Script Automatizado
+### Opçêo 2: Script Automatizado
 Criar script Node.js que:
 1. Lê fullChapters.js
-2. Usa API de tradução (DeepL/Google)
+2. Usa API de traduçêo (DeepL/Google)
 3. Preserva estrutura técnica
 4. Escreve arquivo traduzido
 
-### Opção 3: Continuar com Claude Code
-Usar sublotes menores (250 linhas por vez) para não exceder limites de tokens.
+### Opçêo 3: Continuar com Claude Code
+Usar sublotes menores (250 linhas por vez) para nêo exceder limites de tokens.
 
 ---
 
 ## ⚠️ Notas Importantes
 
-### Termos NÃO Traduzidos
+### Termos NêO Traduzidos
 - Nomes próprios: Dr. Lutfiya Miller, OpenAI, ChatGPT, Claude, Perplexity
 - Ferramentas: Slack, Notion, HubSpot, Salesforce, Zoom, Calendly
 - Termos técnicos: Framework, Prompt, API, Stack, RAG, KPI, RICE, ROI
@@ -137,5 +137,5 @@ Usar sublotes menores (250 linhas por vez) para não exceder limites de tokens.
 
 ---
 
-**Última Atualização:** 2025-12-02
+**Última Atualizaçêo:** 2025-12-02
 **Próximo Passo:** Traduzir fullChapters.js usando estratégia de lotes

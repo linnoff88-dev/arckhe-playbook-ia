@@ -21,25 +21,25 @@ const AICoach = ({ isVisible, onToggle, currentChapter }) => {
       "Lembre-se: o verdadeiro aprendizado acontece quando você aplica esses conceitos com clientes reais."
     ],
     tips: [
-      "Dica profissional: Foque em entender o 'porquê' por trás de cada framework, não apenas em memorizar os passos.",
+      "Dica profissional: Foque em entender o 'porquê' por trás de cada framework, nêo apenas em memorizar os passos.",
       "Tente aplicar o que você aprende imediatamente - mesmo de pequenas formas com clientes atuais.",
-      "Os consultores mais bem-sucedidos são aqueles que adaptam esses frameworks ao seu estilo único."
+      "Os consultores mais bem-sucedidos sêo aqueles que adaptam esses frameworks ao seu estilo único."
     ],
     chapterSpecific: {
-      1: "A chave do Capítulo 1 é entender que dizer 'não' constrói mais confiança do que dizer 'sim' para tudo.",
-      2: "Nas chamadas de descoberta, lembre-se: diagnostique antes de prescrever. Seja o médico, não o traficante.",
-      3: "Sinais de alerta não são apenas avisos - são oportunidades para qualificar maus clientes antes que desperdicem seu tempo.",
-      4: "O preço baseado em valor começa com a compreensão do impacto no negócio do cliente, não do seu investimento de tempo.",
-      5: "Gravar suas chamadas é desconfortável no início, mas é a maneira mais rápida de melhorar sua comunicação.",
+      1: "A chave do Capítulo 1 é entender que dizer 'nêo' constrói mais confiança do que dizer 'sim' para tudo.",
+      2: "Nas chamadas de descoberta, lembre-se: diagnostique antes de prescrever. Seja o médico, nêo o traficante.",
+      3: "Sinais de alerta nêo sêo apenas avisos - sêo oportunidades para qualificar maus clientes antes que desperdicem seu tempo.",
+      4: "O preço baseado em valor começa com a compreensêo do impacto no negócio do cliente, nêo do seu investimento de tempo.",
+      5: "Gravar suas chamadas é desconfortável no início, mas é a maneira mais rápida de melhorar sua comunicaçêo.",
       6: "A auditoria de $20k funciona porque fornece valor imediato enquanto o posiciona como especialista.",
-      7: "Habilidades técnicas abrem a porta, mas habilidades de comunicação mantêm você na sala.",
+      7: "Habilidades técnicas abrem a porta, mas habilidades de comunicaçêo mantêm você na sala.",
       8: "A técnica do Menu Chinês dá aos clientes controle enquanto mantém seu posicionamento premium.",
-      9: "Cada engajamento 'fracassado' é mensalidade para sua educação. Extraia a lição e siga em frente.",
+      9: "Cada engajamento 'fracassado' é mensalidade para sua educaçêo. Extraia a liçêo e siga em frente.",
       10: "Velocidade vem de sistemas. Construa seus templates e frameworks uma vez, use-os para sempre.",
       11: "Compreender os fundamentos de ML diferencia você de 90% dos 'consultores de IA' que só conhecem ChatGPT.",
-      12: "Torne-se a calma na tempestade do seu cliente. Eles estão se afogando no hype da IA - seja sua boia salva-vidas.",
+      12: "Torne-se a calma na tempestade do seu cliente. Eles estêo se afogando no hype da IA - seja sua boia salva-vidas.",
       13: "Introvertidos podem se destacar em consultoria construindo sistemas que atraem clientes em vez de persegui-los.",
-      14: "Ótimos workshops não são sobre transferência de informação - são sobre transformação e engajamento."
+      14: "Ótimos workshops nêo sêo sobre transferência de informaçêo - sêo sobre transformaçêo e engajamento."
     }
   };
 
@@ -59,13 +59,13 @@ const AICoach = ({ isVisible, onToggle, currentChapter }) => {
     if (lowerMessage.includes('olá') || lowerMessage.includes('oi') || lowerMessage.includes('hello') || lowerMessage.includes('hi')) {
       coachReply = getRandomResponse(coachResponses.greeting);
     } else if (lowerMessage.includes('ajuda') || lowerMessage.includes('help') || lowerMessage.includes('preso') || lowerMessage.includes('stuck')) {
-      coachReply = "Vejo que você está procurando ajuda. Com qual conceito ou exercício específico você está tendo dificuldades? Lembre-se, confusão é apenas clareza esperando para acontecer.";
+      coachReply = "Vejo que você está procurando ajuda. Com qual conceito ou exercício específico você está tendo dificuldades? Lembre-se, confusêo é apenas clareza esperando para acontecer.";
     } else if (lowerMessage.includes('exercício') || lowerMessage.includes('exercise') || lowerMessage.includes('prática') || lowerMessage.includes('practice')) {
-      coachReply = "Ótima pergunta sobre exercícios! A melhor abordagem é completá-los imediatamente após ler cada seção. Tente relacionar cada exercício a uma situação real de cliente que você enfrentou.";
+      coachReply = "Ótima pergunta sobre exercícios! A melhor abordagem é completá-los imediatamente após ler cada seçêo. Tente relacionar cada exercício a uma situaçêo real de cliente que você enfrentou.";
     } else if (lowerMessage.includes('cliente') || lowerMessage.includes('client') || lowerMessage.includes('descoberta') || lowerMessage.includes('discovery')) {
-      coachReply = "Interações com clientes são onde teoria encontra realidade. Foque em fazer perguntas 'por quê' e ouvir mais do que falar. A regra 80/20 se aplica: eles devem falar 80% do tempo.";
+      coachReply = "Interações com clientes sêo onde teoria encontra realidade. Foque em fazer perguntas 'por quê' e ouvir mais do que falar. A regra 80/20 se aplica: eles devem falar 80% do tempo.";
     } else if (lowerMessage.includes('preço') || lowerMessage.includes('pricing') || lowerMessage.includes('dinheiro') || lowerMessage.includes('money')) {
-      coachReply = "Precificação é sobre valor, não tempo. Calcule o impacto no negócio da sua solução, depois precifique entre 10-20% desse valor. Nunca compita por preço - compita por expertise.";
+      coachReply = "Precificaçêo é sobre valor, nêo tempo. Calcule o impacto no negócio da sua soluçêo, depois precifique entre 10-20% desse valor. Nunca compita por preço - compita por expertise.";
     } else if (currentChapter && (lowerMessage.includes('capítulo') || lowerMessage.includes('chapter'))) {
       coachReply = coachResponses.chapterSpecific[currentChapter.id] || getRandomResponse(coachResponses.tips);
     } else {
@@ -144,7 +144,7 @@ const AICoach = ({ isVisible, onToggle, currentChapter }) => {
             onClick={() => setMessage("Como aplico isso na vida real?")}
             className="text-xs px-3 py-1 bg-silver-100 rounded-full hover:bg-silver-200"
           >
-            Aplicação Prática
+            Aplicaçêo Prática
           </button>
           <button
             onClick={() => setMessage("Estou me sentindo travado")}

@@ -17,7 +17,7 @@ const Dashboard = ({ chapters, onChapterSelect, progress, points }) => {
     }
   }, [progress, points, chapters]);
 
-  // Função para obter atividades recentes do progresso do usuário
+  // Funçêo para obter atividades recentes do progresso do usuário
   const getRecentActivities = (userProgress, chapters) => {
     const activities = [];
 
@@ -59,7 +59,7 @@ const Dashboard = ({ chapters, onChapterSelect, progress, points }) => {
       if (chapter && quiz.score === quiz.totalQuestions) {
         activities.push({
           type: 'quiz',
-          title: `Pontuação perfeita no quiz "${chapter.title}"`,
+          title: `Pontuaçêo perfeita no quiz "${chapter.title}"`,
           timestamp: quiz.attemptedAt,
           icon: 'fa-medal',
           iconColor: 'text-purple-500',
@@ -102,7 +102,7 @@ const Dashboard = ({ chapters, onChapterSelect, progress, points }) => {
   const getBadgeInfo = (points) => {
     if (points >= 2000) return { name: 'Consultor Master', icon: 'fa-crown', color: 'text-yellow-500' };
     if (points >= 1000) return { name: 'Consultor Sênior', icon: 'fa-medal', color: 'text-purple-500' };
-    if (points >= 500) return { name: 'Estrela em Ascensão', icon: 'fa-star', color: 'text-blue-500' };
+    if (points >= 500) return { name: 'Estrela em Ascensêo', icon: 'fa-star', color: 'text-blue-500' };
     return { name: 'Aprendiz', icon: 'fa-user-graduate', color: 'text-green-500' };
   };
 
@@ -110,7 +110,7 @@ const Dashboard = ({ chapters, onChapterSelect, progress, points }) => {
 
   return (
     <div className="p-8">
-      {/* Seção Hero */}
+      {/* Seçêo Hero */}
       <div className="bg-gradient-to-r from-navy-800 to-navy-600 dark:from-gray-700 dark:to-gray-600 rounded-2xl p-8 text-white mb-8 transition-colors">
         <div className="grid md:grid-cols-2 gap-8">
           <div>

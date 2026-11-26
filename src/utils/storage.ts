@@ -336,7 +336,7 @@ const checkForAchievements = (
         progress.achievements.push({
           id: 'practice-makes-perfect',
           type: 'exercise-streak',
-          title: 'A Prática Leva à Perfeição',
+          title: 'A Prática Leva à Perfeiçêo',
           description: 'Completou 5 exercícios em uma semana',
           earnedAt: now,
           icon: '💪',
@@ -352,7 +352,7 @@ const checkForAchievements = (
         progress.achievements.push({
           id: 'perfect-score',
           type: 'quiz-perfect',
-          title: 'Pontuação Perfeita',
+          title: 'Pontuaçêo Perfeita',
           description: 'Atingiu 100% em um quiz',
           earnedAt: now,
           icon: '💯',

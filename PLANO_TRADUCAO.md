@@ -1,15 +1,15 @@
-# Plano de Ação: Tradução Completa para Português (PT-BR)
+# Plano de Açêo: Traduçêo Completa para Português (PT-BR)
 
-## 📋 Visão Geral
+## 📋 Visêo Geral
 
-Converter toda a aplicação **AI Consulting Playbook** do inglês para português brasileiro, mantendo funcionalidade e permitindo futura expansão para múltiplos idiomas.
+Converter toda a aplicaçêo **AI Consulting Playbook** do inglês para português brasileiro, mantendo funcionalidade e permitindo futura expansêo para múltiplos idiomas.
 
 ---
 
 ## 🎯 Objetivos
 
 1. ✅ Traduzir 100% do conteúdo e interface para PT-BR
-2. ✅ Implementar sistema de internacionalização (i18n)
+2. ✅ Implementar sistema de internacionalizaçêo (i18n)
 3. ✅ Adicionar seletor de idioma PT/EN
 4. ✅ Manter compatibilidade com progresso existente
 
@@ -17,15 +17,15 @@ Converter toda a aplicação **AI Consulting Playbook** do inglês para portugu�
 
 ## 📊 Análise do Escopo
 
-### Arquivos Principais para Tradução
+### Arquivos Principais para Traduçêo
 
-| Arquivo | Linhas | Prioridade | Descrição |
+| Arquivo | Linhas | Prioridade | Descriçêo |
 |---------|--------|------------|-----------|
 | `src/data/fullChapters.js` | 3.756 | 🔴 ALTA | Conteúdo completo dos 15 capítulos |
 | `src/data/chapters.js` | 748 | 🔴 ALTA | Metadados, exercícios, quizzes |
 | `src/components/Dashboard.jsx` | ~300 | 🟡 MÉDIA | Labels, botões, mensagens |
 | `src/components/ChapterView.jsx` | ~200 | 🟡 MÉDIA | Interface de leitura |
-| `src/components/Navigation.jsx` | ~100 | 🟡 MÉDIA | Menu e navegação |
+| `src/components/Navigation.jsx` | ~100 | 🟡 MÉDIA | Menu e navegaçêo |
 | `src/components/ProgressTracker.jsx` | ~150 | 🟡 MÉDIA | Barra de progresso |
 | `src/components/AICoach.jsx` | ~200 | 🟡 MÉDIA | Interface do AI Coach |
 | `src/utils/storage.ts` | 547 | 🟢 BAIXA | Achievements e mensagens do sistema |
@@ -34,7 +34,7 @@ Converter toda a aplicação **AI Consulting Playbook** do inglês para portugu�
 
 ---
 
-## 🏗️ Arquitetura da Solução
+## 🏗️ Arquitetura da Soluçêo
 
 ### Estrutura de Diretórios (Nova)
 
@@ -57,14 +57,14 @@ src/
 │   └── fullChapters.js          # Remover (mover para locales/)
 ```
 
-### Sistema de Internacionalização
+### Sistema de Internacionalizaçêo
 
 ```javascript
 // LanguageContext.jsx
 const LanguageContext = {
   currentLanguage: 'pt-BR' | 'en',
   setLanguage: (lang) => { ... },
-  t: (key) => { ... },  // Função de tradução
+  t: (key) => { ... },  // Funçêo de traduçêo
   chapters: { ... },     // Conteúdo dos capítulos
   ui: { ... }           // Textos da interface
 }
@@ -74,7 +74,7 @@ const LanguageContext = {
 
 ## 📝 Etapas Detalhadas
 
-### **FASE 1: Preparação da Estrutura** ⏱️ 30 min
+### **FASE 1: Preparaçêo da Estrutura** ⏱️ 30 min
 
 - [x] Analisar arquivos atuais
 - [ ] Criar diretório `src/locales/`
@@ -82,7 +82,7 @@ const LanguageContext = {
 - [ ] Criar `LanguageContext.jsx`
 - [ ] Mover conteúdo original para `locales/en/`
 
-### **FASE 2: Tradução do Conteúdo Principal** ⏱️ 3-4 horas
+### **FASE 2: Traduçêo do Conteúdo Principal** ⏱️ 3-4 horas
 
 #### 2.1 Traduzir Metadados dos Capítulos
 - [ ] Copiar `chapters.js` → `locales/pt-BR/chapters.js`
@@ -109,7 +109,7 @@ const LanguageContext = {
 - [ ] Traduzir Capítulo 14
 - [ ] Traduzir Capítulo 15
 
-### **FASE 3: Tradução da Interface (UI)** ⏱️ 1-2 horas
+### **FASE 3: Traduçêo da Interface (UI)** ⏱️ 1-2 horas
 
 #### 3.1 Criar Arquivo de Traduções UI
 - [ ] Criar `locales/pt-BR/ui.json`
@@ -146,14 +146,14 @@ const LanguageContext = {
 - [ ] Traduzir achievement descriptions
 - [ ] Traduzir mensagens do sistema
 
-### **FASE 4: Implementação do Sistema i18n** ⏱️ 1 hora
+### **FASE 4: Implementaçêo do Sistema i18n** ⏱️ 1 hora
 
 - [ ] Implementar `LanguageContext.jsx`
 - [ ] Adicionar provider em `App.jsx`
 - [ ] Criar hook `useTranslation()`
 - [ ] Atualizar `storage.ts` para salvar preferência de idioma
 
-### **FASE 5: Integração nos Componentes** ⏱️ 1-2 horas
+### **FASE 5: Integraçêo nos Componentes** ⏱️ 1-2 horas
 
 - [ ] Atualizar `Dashboard.jsx` para usar `useTranslation()`
 - [ ] Atualizar `Navigation.jsx` para usar `useTranslation()`
@@ -169,11 +169,11 @@ const LanguageContext = {
 - [ ] Persistir escolha no LocalStorage
 - [ ] Testar troca de idioma em tempo real
 
-### **FASE 7: Testes e Validação** ⏱️ 1 hora
+### **FASE 7: Testes e Validaçêo** ⏱️ 1 hora
 
-- [ ] Testar navegação completa em PT-BR
-- [ ] Testar navegação completa em EN
-- [ ] Verificar formatação markdown
+- [ ] Testar navegaçêo completa em PT-BR
+- [ ] Testar navegaçêo completa em EN
+- [ ] Verificar formataçêo markdown
 - [ ] Testar quizzes em ambos idiomas
 - [ ] Testar exercícios em ambos idiomas
 - [ ] Verificar achievements
@@ -190,13 +190,13 @@ const LanguageContext = {
 
 ---
 
-## 🚀 Estratégia de Execução
+## 🚀 Estratégia de Execuçêo
 
 ### Abordagem Recomendada: **Híbrida**
 
-1. **IA para tradução inicial** (rápido, ~70% qualidade)
-2. **Revisão manual** para contexto de AI consulting
-3. **Iteração por capítulo** (não tudo de uma vez)
+1. **IA para traduçêo inicial** (rápido, ~70% qualidade)
+2. **Revisêo manual** para contexto de AI consulting
+3. **Iteraçêo por capítulo** (nêo tudo de uma vez)
 
 ### Ordem de Prioridade
 
@@ -219,7 +219,7 @@ const LanguageContext = {
 | Fase 2: Conteúdo Principal | 3-4 horas | 🔴 Alta |
 | Fase 3: Interface UI | 1-2 horas | 🟡 Média |
 | Fase 4: Sistema i18n | 1 hora | 🟡 Média |
-| Fase 5: Integração | 1-2 horas | 🟡 Média |
+| Fase 5: Integraçêo | 1-2 horas | 🟡 Média |
 | Fase 6: Seletor | 30 min | 🟢 Baixa |
 | Fase 7: Testes | 1 hora | 🟢 Baixa |
 | Fase 8: Deploy | 15 min | 🟢 Baixa |
@@ -229,9 +229,9 @@ const LanguageContext = {
 
 ## 📌 Decisões Técnicas
 
-### 1. **Idioma Padrão**
-- **PT-BR** será o idioma padrão
-- EN disponível como opção secundária
+### 1. **Idioma Padrêo**
+- **PT-BR** será o idioma padrêo
+- EN disponível como opçêo secundária
 
 ### 2. **Persistência**
 ```javascript
@@ -242,13 +242,13 @@ const LanguageContext = {
 }
 ```
 
-### 3. **Formato de Tradução**
+### 3. **Formato de Traduçêo**
 - Manter markdown syntax (`**bold**`, `### headers`, etc.)
 - Preservar emojis e callouts
 - Adaptar exemplos culturalmente quando necessário
 
 ### 4. **Fallback**
-Se tradução não existir → mostrar texto em inglês com aviso
+Se traduçêo nêo existir → mostrar texto em inglês com aviso
 
 ---
 
@@ -258,7 +258,7 @@ Se tradução não existir → mostrar texto em inglês com aviso
 - [ ] Todos os 15 capítulos traduzidos
 - [ ] Seletor de idioma funcionando
 - [ ] Progresso do usuário preservado
-- [ ] Zero erros de renderização
+- [ ] Zero erros de renderizaçêo
 - [ ] Build sem warnings
 - [ ] Site deployado e acessível
 
@@ -269,7 +269,7 @@ Se tradução não existir → mostrar texto em inglês com aviso
 1. ✅ Aprovar este plano
 2. ⏳ Executar Fase 1 (criar estrutura)
 3. ⏳ Executar Fase 4 (implementar i18n)
-4. ⏳ Começar tradução dos capítulos
+4. ⏳ Começar traduçêo dos capítulos
 
 ---
 
@@ -277,7 +277,7 @@ Se tradução não existir → mostrar texto em inglês com aviso
 
 - **Backup**: Todo código original será preservado em `locales/en/`
 - **Git**: Commits atômicos por fase
-- **Revisão**: Conteúdo técnico precisa de validação humana
+- **Revisêo**: Conteúdo técnico precisa de validaçêo humana
 - **Vocabulário**: Manter consistência em termos técnicos
   - AI → IA
   - Consulting → Consultoria
@@ -287,6 +287,6 @@ Se tradução não existir → mostrar texto em inglês com aviso
 
 ---
 
-**Data de Criação:** 2025-12-02
-**Última Atualização:** 2025-12-02
-**Status:** 📋 Aguardando aprovação para execução
+**Data de Criaçêo:** 2025-12-02
+**Última Atualizaçêo:** 2025-12-02
+**Status:** 📋 Aguardando aprovaçêo para execuçêo

@@ -10,65 +10,65 @@ export const chaptersData = [
     duration: "45 min",
     videoUrl: "https://www.loom.com/share/b44905d90bee4eea9194a5da81e38a11",
     keyTakeaways: [
-      "O Mal-Entendido de $30.000 - Por que dizer 'não' constrói confiança",
-      "IA é um luxo, não um direito - O posicionamento que vence",
-      "O framework de Avaliação de Prontidão em 4 Pontos",
-      "A Estratégia de Três Níveis: Educação, Preparação, Implementação"
+      "O Mal-Entendido de $30.000 - Por que dizer 'nêo' constrói confiança",
+      "IA é um luxo, nêo um direito - O posicionamento que vence",
+      "O framework de Avaliaçêo de Prontidêo em 4 Pontos",
+      "A Estratégia de Três Níveis: Educaçêo, Preparaçêo, Implementaçêo"
     ],
-    overview: "Domine a fundação da consultoria premium em IA entendendo por que a maioria dos consultores falha e como se posicionar como um conselheiro honesto em vez de um vendedor de hype.",
+    overview: "Domine a fundaçêo da consultoria premium em IA entendendo por que a maioria dos consultores falha e como se posicionar como um conselheiro honesto em vez de um vendedor de hype.",
     sections: [
       {
         title: "O Gancho de Abertura",
-        content: "Aprenda o poder de recusar dinheiro para construir confiança e por que o consultor premium dá aos clientes o que eles precisam, não o que eles querem."
+        content: "Aprenda o poder de recusar dinheiro para construir confiança e por que o consultor premium dá aos clientes o que eles precisam, nêo o que eles querem."
       },
       {
         title: "Mudança de Posicionamento Central",
-        content: "Entenda por que 'IA é um luxo, não um direito' e como esta postura provocativa filtra clientes ruins enquanto atrai clientes premium."
+        content: "Entenda por que 'IA é um luxo, nêo um direito' e como esta postura provocativa filtra clientes ruins enquanto atrai clientes premium."
       },
       {
         title: "O Teste Decisivo",
-        content: "Domine a Avaliação de Prontidão em 4 pontos: Processos, Dados, Adesão e Sistemas. Aprenda a diagnosticar se os clientes conquistaram o direito de usar IA."
+        content: "Domine a Avaliaçêo de Prontidêo em 4 pontos: Processos, Dados, Adesêo e Sistemas. Aprenda a diagnosticar se os clientes conquistaram o direito de usar IA."
       },
       {
         title: "Framework de Três Níveis",
-        content: "Estruture suas ofertas em Educação (Nível 3), Preparação (Nível 2) e Implementação (Nível 1). Descubra por que o Nível 2 é onde está o dinheiro real."
+        content: "Estruture suas ofertas em Educaçêo (Nível 3), Preparaçêo (Nível 2) e Implementaçêo (Nível 1). Descubra por que o Nível 2 é onde está o dinheiro real."
       }
     ],
     exercises: [
       {
         type: "assessment",
-        title: "Verificador de Prontidão do Cliente",
+        title: "Verificador de Prontidêo do Cliente",
         description: "Pratique avaliar um cliente fictício usando o framework de 4 pontos",
         points: 100
       },
       {
         type: "writing",
-        title: "Crie Sua Declaração de Posicionamento",
+        title: "Crie Sua Declaraçêo de Posicionamento",
         description: "Escreva seu próprio posicionamento provocativo que filtra clientes",
         points: 150
       }
     ],
     quiz: [
       {
-        question: "Qual porcentagem do mercado está realmente pronta para implementação de IA (Nível 1)?",
+        question: "Qual porcentagem do mercado está realmente pronta para implementaçêo de IA (Nível 1)?",
         options: ["90%", "50%", "10%", "25%"],
         correct: 2,
-        explanation: "Apenas cerca de 10% das empresas passam nos 4 pontos de verificação de prontidão e estão verdadeiramente prontas para implementação de IA."
+        explanation: "Apenas cerca de 10% das empresas passam nos 4 pontos de verificaçêo de prontidêo e estêo verdadeiramente prontas para implementaçêo de IA."
       },
       {
         question: "Qual nível tipicamente gera a receita mais sustentável?",
-        options: ["Nível 1 (Implementação)", "Nível 2 (Preparação)", "Nível 3 (Educação)", "Todos igualmente"],
+        options: ["Nível 1 (Implementaçêo)", "Nível 2 (Preparaçêo)", "Nível 3 (Educaçêo)", "Todos igualmente"],
         correct: 1,
-        explanation: "O trabalho de Nível 2 (Preparação) - corrigir fundações, organizar dados, documentar processos - cria valor a longo prazo e receita sustentável."
+        explanation: "O trabalho de Nível 2 (Preparaçêo) - corrigir fundações, organizar dados, documentar processos - cria valor a longo prazo e receita sustentável."
       }
     ],
-    reflection: "Pense em uma ocasião em que você disse 'sim' quando deveria ter dito 'não' a um cliente. O que você faria diferente usando este framework?"
+    reflection: "Pense em uma ocasiêo em que você disse 'sim' quando deveria ter dito 'nêo' a um cliente. O que você faria diferente usando este framework?"
   },
   {
     id: 2,
     number: "02",
     title: "A Arte da Chamada de Descoberta",
-    subtitle: "Seja o Médico, Não o Traficante",
+    subtitle: "Seja o Médico, Nêo o Traficante",
     icon: "fa-phone",
     color: "from-navy-600 to-navy-400",
     duration: "50 min",
@@ -87,7 +87,7 @@ export const chaptersData = [
       },
       {
         title: "Framework de Descoberta",
-        content: "Domine a abordagem sistemática para descobrir problemas reais de negócio, não apenas desejos superficiais de IA."
+        content: "Domine a abordagem sistemática para descobrir problemas reais de negócio, nêo apenas desejos superficiais de IA."
       },
       {
         title: "Lidando com Objeções",
@@ -95,13 +95,13 @@ export const chaptersData = [
       },
       {
         title: "Construindo Confiança",
-        content: "Converta uma chamada de descoberta em confiança imediata através de vulnerabilidade estratégica e avaliação honesta."
+        content: "Converta uma chamada de descoberta em confiança imediata através de vulnerabilidade estratégica e avaliaçêo honesta."
       }
     ],
     exercises: [
       {
         type: "roleplay",
-        title: "Simulação de Chamada de Descoberta",
+        title: "Simulaçêo de Chamada de Descoberta",
         description: "Pratique conduzir uma chamada de descoberta com um cliente simulado por IA",
         points: 200
       },
@@ -115,18 +115,18 @@ export const chaptersData = [
     quiz: [
       {
         question: "Qual é a primeira coisa que você deve fazer quando um cliente diz 'Me mostre a mágica da IA'?",
-        options: ["Demonstrar suas melhores ferramentas", "Perguntar sobre o orçamento", "Diagnosticar a prontidão", "Agendar outra chamada"],
+        options: ["Demonstrar suas melhores ferramentas", "Perguntar sobre o orçamento", "Diagnosticar a prontidêo", "Agendar outra chamada"],
         correct: 2,
-        explanation: "Sempre diagnostique antes de demonstrar. Entender a prontidão deles previne demos desperdiçadas e projetos fracassados."
+        explanation: "Sempre diagnostique antes de demonstrar. Entender a prontidêo deles previne demos desperdiçadas e projetos fracassados."
       }
     ],
-    reflection: "Como você pode mudar de vender recursos para diagnosticar problemas na sua próxima interação com cliente?"
+    reflection: "Como você pode mudar de vender recursos para diagnosticar problemas na sua próxima interaçêo com cliente?"
   },
   {
     id: 3,
     number: "03",
     title: "Lendo o Ambiente e Sinais de Alerta",
-    subtitle: "A Manhã Depois da Chamada",
+    subtitle: "A Manhê Depois da Chamada",
     icon: "fa-flag",
     color: "from-red-600 to-red-400",
     duration: "40 min",
@@ -137,10 +137,10 @@ export const chaptersData = [
       "O problema do 'Back-End Espaguete'",
       "Quando se afastar do dinheiro"
     ],
-    overview: "Desenvolva a intuição para identificar clientes e situações problemáticas antes que eles descarrilem seus projetos e reputação.",
+    overview: "Desenvolva a intuiçêo para identificar clientes e situações problemáticas antes que eles descarrilem seus projetos e reputaçêo.",
     sections: [
       {
-        title: "A Manhã Depois da Chamada",
+        title: "A Manhê Depois da Chamada",
         content: "As consequências caóticas das chamadas de descoberta e o framework mental para transformar caos em diagnóstico claro."
       },
       {
@@ -149,14 +149,14 @@ export const chaptersData = [
       },
       {
         title: "O Diretor Sobrecarregado (Cenário B: 21-100 Pessoas)",
-        content: "Domine a estratégia 'entrar e expandir' com empresas de médio porte usando priorização com framework RICE."
+        content: "Domine a estratégia 'entrar e expandir' com empresas de médio porte usando priorizaçêo com framework RICE."
       },
       {
         title: "O Labirinto Corporativo (Cenário C: 100+ Pessoas)",
         content: "Navegue a política corporativa e construa vitórias rápidas fora de sua arquitetura de sistema complexa."
       },
       {
-        title: "A Prescrição: Sendo o Médico 'Educadamente Implacável'",
+        title: "A Prescriçêo: Sendo o Médico 'Educadamente Implacável'",
         content: "Escolha a plataforma certa e entregue recomendações honestas que constroem confiança através de amor duro."
       },
       {
@@ -176,7 +176,7 @@ export const chaptersData = [
   {
     id: 4,
     number: "04",
-    title: "Design de Soluções e Precificação Escalável",
+    title: "Design de Soluções e Precificaçêo Escalável",
     subtitle: "Do Caos à Calma",
     icon: "fa-dollar-sign",
     color: "from-green-600 to-green-400",
@@ -184,11 +184,11 @@ export const chaptersData = [
     videoUrl: "https://www.loom.com/share/663789411f214ff685fb51a0c3a17e03",
     keyTakeaways: [
       "Tornando-se a 'calma na tempestade' para clientes sobrecarregados",
-      "Precificação baseada em valor vs cobrança por hora",
+      "Precificaçêo baseada em valor vs cobrança por hora",
       "O posicionamento de parceiro vs fornecedor",
-      "Escalando através de produtização"
+      "Escalando através de produtizaçêo"
     ],
-    overview: "Projete soluções que abordam problemas reais de negócio e as precifique pelo valor, não pelo tempo.",
+    overview: "Projete soluções que abordam problemas reais de negócio e as precifique pelo valor, nêo pelo tempo.",
     sections: [
       {
         title: "Do Caos à Calma: O Princípio da Confiança",
@@ -199,26 +199,26 @@ export const chaptersData = [
         content: "Investigue ineficiências usando quatro planilhas forenses para mapear ferramentas, fontes de conhecimento, processos e stakeholders."
       },
       {
-        title: "Tornando Tangível: A Avaliação de Baseline Que Prova Seu Valor",
+        title: "Tornando Tangível: A Avaliaçêo de Baseline Que Prova Seu Valor",
         content: "Estabeleça métricas mensuráveis de antes/depois usando frameworks de KPI para demonstrar valor concreto."
       },
       {
-        title: "A Implantação em 3 Atos: Do Piloto à Otimização",
-        content: "Execute implementação sistemática através das fases Piloto, Escala e Otimização para sucesso a longo prazo."
+        title: "A Implantaçêo em 3 Atos: Do Piloto à Otimizaçêo",
+        content: "Execute implementaçêo sistemática através das fases Piloto, Escala e Otimizaçêo para sucesso a longo prazo."
       },
       {
         title: "A Estratégia Centralizada: Encontrando o Primeiro Dominó",
-        content: "Priorize projetos adjacentes à receita para máximo impacto e construção de capital político."
+        content: "Priorize projetos adjacentes à receita para máximo impacto e construçêo de capital político."
       },
       {
-        title: "O Ecossistema: Uma Estratégia de Precificação Que Escala",
+        title: "O Ecossistema: Uma Estratégia de Precificaçêo Que Escala",
         content: "Construa uma escada de engajamento em camadas desde acesso à comunidade até parcerias corporativas que captura cada tipo de cliente."
       }
     ],
     exercises: [
       {
         type: "calculator",
-        title: "Calculadora de Precificação por Valor",
+        title: "Calculadora de Precificaçêo por Valor",
         description: "Calcule o valor real de suas soluções",
         points: 100
       }
@@ -242,12 +242,12 @@ export const chaptersData = [
     overview: "Domine o uso sistemático de IA para dissecar suas chamadas e eliminar fraquezas através de feedback imparcial que contorna o ego.",
     sections: [
       {
-        title: "Por Que Você Não Pode Confiar em um Humano (Nem em Você Mesmo)",
-        content: "A psicologia da autoavaliação enviesada e por que feedback humano desencadeia reações defensivas que previnem melhoria."
+        title: "Por Que Você Nêo Pode Confiar em um Humano (Nem em Você Mesmo)",
+        content: "A psicologia da autoavaliaçêo enviesada e por que feedback humano desencadeia reações defensivas que previnem melhoria."
       },
       {
         title: "O Protocolo 'Arya': Um Espelho Incansável",
-        content: "Processo passo a passo para usar IA para analisar suas chamadas, incluindo prompts exatos e configuração técnica."
+        content: "Processo passo a passo para usar IA para analisar suas chamadas, incluindo prompts exatos e configuraçêo técnica."
       },
       {
         title: "As Seis Dimensões de Presença Executiva",
@@ -279,7 +279,7 @@ export const chaptersData = [
     id: 6,
     number: "06",
     title: "O Raio-X de $20.000",
-    subtitle: "Construindo a Automação de Auditoria",
+    subtitle: "Construindo a Automaçêo de Auditoria",
     icon: "fa-x-ray",
     color: "from-blue-600 to-blue-400",
     duration: "60 min",
@@ -287,10 +287,10 @@ export const chaptersData = [
     keyTakeaways: [
       "Por que o 'Raio-X' de $20.000 vira toda a dinâmica de vendas",
       "Modelos de negócio: Armadilha do Especialista vs Ativo do Arquiteto",
-      "Construindo o sistema de automação de auditoria de 4 componentes",
-      "A abordagem 'Caixa Preta' para proteção de propriedade intelectual"
+      "Construindo o sistema de automaçêo de auditoria de 4 componentes",
+      "A abordagem 'Caixa Preta' para proteçêo de propriedade intelectual"
     ],
-    overview: "Construa a Automação de Auditoria de $20.000 - um sistema escalável que converte prospects céticos em clientes de alto valor provando problemas com os próprios dados deles.",
+    overview: "Construa a Automaçêo de Auditoria de $20.000 - um sistema escalável que converte prospects céticos em clientes de alto valor provando problemas com os próprios dados deles.",
     sections: [
       {
         title: "A Pergunta de $20.000",
@@ -302,7 +302,7 @@ export const chaptersData = [
       },
       {
         title: "A Anatomia do Seu 'Raio-X' de $20K",
-        content: "Os quatro componentes cruciais: Problema Específico (Nicho), Inputs (Alimentação de Dados), Motor (Molho Secreto) e Output (Momento Aha!)."
+        content: "Os quatro componentes cruciais: Problema Específico (Nicho), Inputs (Alimentaçêo de Dados), Motor (Molho Secreto) e Output (Momento Aha!)."
       },
       {
         title: "A Primeira Passagem Manual: Destilando Seu Gênio",
@@ -310,15 +310,15 @@ export const chaptersData = [
       },
       {
         title: "Da Lógica ao 'Motor': A Stack 'Caixa Preta'",
-        content: "Construindo o sistema de automação de três camadas: Porta da Frente (Ingestão de Dados), Cérebro (Motor de Análise) e Impressora (Camada de Apresentação)."
+        content: "Construindo o sistema de automaçêo de três camadas: Porta da Frente (Ingestêo de Dados), Cérebro (Motor de Análise) e Impressora (Camada de Apresentaçêo)."
       },
       {
         title: "Entregando o 'Momento Aha!': O Pitch Pago de $20k",
-        content: "A reunião masterclass onde consultores são pagos $20.000 para apresentar seu engajamento principal de $200.000 usando o relatório bombástico de uma página."
+        content: "A reuniêo masterclass onde consultores sêo pagos $20.000 para apresentar seu engajamento principal de $200.000 usando o relatório bombástico de uma página."
       },
       {
         title: "Seu Primeiro Ativo Verdadeiro",
-        content: "Transição de especialista para arquiteto e desbloqueio do modelo de consultoria de alto valor através da máquina de 'Raio-X'."
+        content: "Transiçêo de especialista para arquiteto e desbloqueio do modelo de consultoria de alto valor através da máquina de 'Raio-X'."
       }
     ],
     exercises: [
@@ -334,30 +334,30 @@ export const chaptersData = [
     id: 7,
     number: "07",
     title: "O Multiplicador Humano",
-    subtitle: "Por Que Comunicação É Tudo",
+    subtitle: "Por Que Comunicaçêo É Tudo",
     icon: "fa-comments",
     color: "from-indigo-600 to-indigo-400",
     duration: "45 min",
     videoUrl: "https://www.loom.com/share/04b13a497f404ab0a7fef1797ab9a26e",
     keyTakeaways: [
-      "Comunicação supera habilidade técnica sempre",
+      "Comunicaçêo supera habilidade técnica sempre",
       "A linguagem apropriada para diferentes audiências",
       "Técnicas de escuta ativa",
       "Construindo confiança através de clareza"
     ],
-    overview: "Domine as habilidades de comunicação que separam consultores de seis dígitos de implementadores técnicos.",
+    overview: "Domine as habilidades de comunicaçêo que separam consultores de seis dígitos de implementadores técnicos.",
     sections: [
       {
         title: "A Verdade Brutal",
-        content: "Por que habilidades técnicas perfeitas não significam nada sem capacidade de comunicação."
+        content: "Por que habilidades técnicas perfeitas nêo significam nada sem capacidade de comunicaçêo."
       },
       {
-        title: "Calibração de Audiência",
+        title: "Calibraçêo de Audiência",
         content: "Adaptando sua mensagem para C-suite, gerentes e equipes técnicas."
       },
       {
         title: "Confiança Através de Transparência",
-        content: "Construindo relacionamentos duradouros através de comunicação honesta e clara."
+        content: "Construindo relacionamentos duradouros através de comunicaçêo honesta e clara."
       }
     ]
   },
@@ -373,14 +373,14 @@ export const chaptersData = [
     keyTakeaways: [
       "A abordagem de empacotamento modular de serviços",
       "Como empresas Fortune 500 compram serviços",
-      "Psicologia da 'versão light de 8'",
+      "Psicologia da 'versêo light de 8'",
       "Criando ofertas flexíveis e escaláveis"
     ],
     overview: "Aprenda a técnica sofisticada de empacotamento que empresas Fortune 500 esperam de seus fornecedores.",
     sections: [
       {
         title: "A História de Origem",
-        content: "Como uma educação de cliente levou a uma transformação completa no empacotamento de serviços."
+        content: "Como uma educaçêo de cliente levou a uma transformaçêo completa no empacotamento de serviços."
       },
       {
         title: "Arquitetura de Menu",
@@ -411,11 +411,11 @@ export const chaptersData = [
     videoUrl: "https://www.loom.com/share/db419f57adc14de99a2d654b01c23908",
     keyTakeaways: [
       "Aprendendo com erros e engajamentos de baixo valor",
-      "A armadilha do Fiverr e graduação de plataforma",
-      "Extraindo lições de cada interação",
+      "A armadilha do Fiverr e graduaçêo de plataforma",
+      "Extraindo lições de cada interaçêo",
       "Construindo limites e padrões"
     ],
-    overview: "Transforme cada interação com cliente, até desastres, em experiências valiosas de aprendizado.",
+    overview: "Transforme cada interaçêo com cliente, até desastres, em experiências valiosas de aprendizado.",
     sections: [
       {
         title: "O Desastre Dominicano",
@@ -423,10 +423,10 @@ export const chaptersData = [
       },
       {
         title: "Mentalidade de Taxa de Matrícula",
-        content: "Reenquadrando fracassos como investimentos em educação."
+        content: "Reenquadrando fracassos como investimentos em educaçêo."
       },
       {
-        title: "Evolução de Plataforma",
+        title: "Evoluçêo de Plataforma",
         content: "Graduando de plataformas de baixo valor para posicionamento premium."
       }
     ]
@@ -434,7 +434,7 @@ export const chaptersData = [
   {
     id: 10,
     number: "10",
-    title: "A Apresentação das 23h",
+    title: "A Apresentaçêo das 23h",
     subtitle: "O Código de Trapaça do Consultor",
     icon: "fa-clock",
     color: "from-teal-600 to-teal-400",
@@ -442,9 +442,9 @@ export const chaptersData = [
     videoUrl: "https://www.loom.com/share/6c03f2acef6f4a05a732d020033a82e0",
     keyTakeaways: [
       "Criando workshops prontos para cliente em menos de uma hora",
-      "A abordagem sistemática para criação rápida de conteúdo",
+      "A abordagem sistemática para criaçêo rápida de conteúdo",
       "Alavancando IA para pesquisa e estrutura",
-      "Apresentação profissional em tempo mínimo"
+      "Apresentaçêo profissional em tempo mínimo"
     ],
     overview: "Domine o sistema para criar workshops convincentes e personalizados em velocidade relâmpago.",
     sections: [
@@ -454,11 +454,11 @@ export const chaptersData = [
       },
       {
         title: "O Sistema",
-        content: "Framework passo a passo para criação rápida de workshop."
+        content: "Framework passo a passo para criaçêo rápida de workshop."
       },
       {
         title: "Qualidade em Velocidade",
-        content: "Mantendo excelência enquanto trabalha sob pressão extrema de tempo."
+        content: "Mantendo excelência enquanto trabalha sob pressêo extrema de tempo."
       }
     ],
     exercises: [
@@ -473,7 +473,7 @@ export const chaptersData = [
   {
     id: 11,
     number: "11",
-    title: "A IA Que 90% Não Conhecem",
+    title: "A IA Que 90% Nêo Conhecem",
     subtitle: "Além da IA Generativa",
     icon: "fa-brain",
     color: "from-pink-600 to-pink-400",
@@ -489,14 +489,14 @@ export const chaptersData = [
     sections: [
       {
         title: "A Lacuna de Conhecimento",
-        content: "O que a maioria dos consultores de IA não entende sobre aprendizado de máquina."
+        content: "O que a maioria dos consultores de IA nêo entende sobre aprendizado de máquina."
       },
       {
         title: "Fundações Técnicas",
         content: "Conceitos essenciais de ML que todo consultor deveria conhecer."
       },
       {
-        title: "Estratégia de Aplicação",
+        title: "Estratégia de Aplicaçêo",
         content: "Escolhendo a ferramenta certa para o problema certo."
       }
     ]
@@ -528,7 +528,7 @@ export const chaptersData = [
       },
       {
         title: "Valor Insubstituível",
-        content: "Construindo relacionamentos e expertise que não podem ser commoditizados."
+        content: "Construindo relacionamentos e expertise que nêo podem ser commoditizados."
       }
     ]
   },
@@ -544,21 +544,21 @@ export const chaptersData = [
     keyTakeaways: [
       "Construindo um sistema de clientes inbound",
       "Estratégia de conteúdo para introvertidos",
-      "A solução 'Eu odeio incomodar pessoas'",
+      "A soluçêo 'Eu odeio incomodar pessoas'",
       "Criando posicionamento magnético"
     ],
-    overview: "Construa um sistema de aquisição de clientes que funcione com sua personalidade, não contra ela.",
+    overview: "Construa um sistema de aquisiçêo de clientes que funcione com sua personalidade, nêo contra ela.",
     sections: [
       {
-        title: "A Confissão",
+        title: "A Confissêo",
         content: "Por que táticas de vendas tradicionais falham para introvertidos."
       },
       {
         title: "Arquitetura Inbound",
-        content: "Construindo sistemas que atraem clientes sem prospecção fria."
+        content: "Construindo sistemas que atraem clientes sem prospecçêo fria."
       },
       {
-        title: "Construção de Autoridade",
+        title: "Construçêo de Autoridade",
         content: "Estabelecendo expertise que faz clientes te procurarem."
       }
     ]
@@ -586,11 +586,11 @@ export const chaptersData = [
       },
       {
         title: "Design Pré-Voo",
-        content: "Preparação sistemática que garante sucesso do workshop."
+        content: "Preparaçêo sistemática que garante sucesso do workshop."
       },
       {
         title: "Técnica do Humano 3D",
-        content: "Movendo de apresentação robótica para conexão autêntica."
+        content: "Movendo de apresentaçêo robótica para conexêo autêntica."
       }
     ],
     exercises: [
@@ -621,7 +621,7 @@ export const chaptersData = [
     sections: [
       {
         title: "O Segredo de $10.000 por Mês",
-        content: "Por que comunidades B2C de IA estão falhando e o modelo íntimo B2B que está imprimindo dinheiro."
+        content: "Por que comunidades B2C de IA estêo falhando e o modelo íntimo B2B que está imprimindo dinheiro."
       },
       {
         title: "A Jogada do Ecossistema",
@@ -633,11 +633,11 @@ export const chaptersData = [
       },
       {
         title: "Design do Retainer Light",
-        content: "Psicologia de precificação e o modelo de ascensão em camadas que mantém clientes fisgados."
+        content: "Psicologia de precificaçêo e o modelo de ascensêo em camadas que mantém clientes fisgados."
       },
       {
         title: "O Roteiro Mina de Ouro de 90 Dias",
-        content: "Plano de implementação fase por fase com scripts para cada cenário."
+        content: "Plano de implementaçêo fase por fase com scripts para cada cenário."
       }
     ],
     exercises: [
@@ -655,7 +655,7 @@ export const chaptersData = [
       },
       {
         type: "writing",
-        title: "Criação de Biblioteca de Scripts",
+        title: "Criaçêo de Biblioteca de Scripts",
         description: "Escreva scripts para chamadas de descoberta, auditorias e transições de comunidade",
         points: 175
       }
@@ -666,22 +666,22 @@ export const chaptersData = [
         options: [
           "Muito caras para manter",
           "Impossível escalar intimidade e altas taxas de churn",
-          "Não há conteúdo suficiente para preencher",
+          "Nêo há conteúdo suficiente para preencher",
           "Muito difícil de comercializar"
         ],
         correct: 1,
-        explanation: "O problema central é que intimidade não pode ser escalada para 700+ pessoas, levando a alto churn. O conhecimento também está se tornando commoditizado, e o mercado está saturado com experiências decepcionantes."
+        explanation: "O problema central é que intimidade nêo pode ser escalada para 700+ pessoas, levando a alto churn. O conhecimento também está se tornando commoditizado, e o mercado está saturado com experiências decepcionantes."
       },
       {
         question: "O que é 'Retainer Light' no modelo de comunidade B2B?",
         options: [
           "Um pacote de consultoria de escopo reduzido",
-          "Acesso fracionado de $99/mês como proteção de downsell",
+          "Acesso fracionado de $99/mês como proteçêo de downsell",
           "Um teste grátis de serviços de consultoria",
           "Um programa de coaching em grupo"
         ],
         correct: 1,
-        explanation: "Retainer Light é um nível de $99/mês que fornece acesso fracionado à sua expertise, servindo como proteção de downsell para manter clientes em seu ecossistema quando não podem pagar retainers completos."
+        explanation: "Retainer Light é um nível de $99/mês que fornece acesso fracionado à sua expertise, servindo como proteçêo de downsell para manter clientes em seu ecossistema quando nêo podem pagar retainers completos."
       },
       {
         question: "O que é a 'Estratégia da Serragem' para conteúdo de comunidade?",
@@ -698,12 +698,12 @@ export const chaptersData = [
         question: "Como o hack de roteamento Calendly captura clientes 'quase'?",
         options: [
           "Agendando-os automaticamente em chamadas mais baratas",
-          "Rastreando quem visita mas não agenda devido ao preço, então oferecendo Retainer Light",
+          "Rastreando quem visita mas nêo agenda devido ao preço, entêo oferecendo Retainer Light",
           "Enviando e-mails de acompanhamento para todos os visitantes",
           "Reduzindo preços para prospects hesitantes"
         ],
         correct: 1,
-        explanation: "O hack envolve verificar a aba 'respostas' no Calendly para ver quem 'não agendou um evento quando apresentado com a página de reserva' (geralmente devido ao preço), então oferecer pessoalmente a comunidade Retainer Light de $99/mês como alternativa."
+        explanation: "O hack envolve verificar a aba 'respostas' no Calendly para ver quem 'nêo agendou um evento quando apresentado com a página de reserva' (geralmente devido ao preço), entêo oferecer pessoalmente a comunidade Retainer Light de $99/mês como alternativa."
       }
     ],
     reflection: "Como você pode transformar seus relacionamentos atuais com clientes de 'casos de uma noite' transacionais em um ecossistema pegajoso? Como seria sua estrutura de comunidade de três níveis, e qual valor específico você forneceria em cada nível para justificar as mudanças psicológicas de preço de 'algumas xícaras de café por mês' para status de retainer VIP?"

@@ -170,7 +170,7 @@ const ChapterView = ({ chapter, onComplete, onBack }) => {
               <h3 className="text-2xl font-bold mb-2">
                 {progress.quizScore >= 80 ? 'Excelente Trabalho!' : 'Continue Aprendendo!'}
               </h3>
-              <p className="text-lg mb-6">Sua Pontuação: {progress.quizScore}%</p>
+              <p className="text-lg mb-6">Sua Pontuaçêo: {progress.quizScore}%</p>
 
               {chapter.quiz?.map((question, index) => (
                 <div key={index} className="mb-4 p-4 bg-silver-50 rounded-lg text-left">
@@ -232,15 +232,15 @@ const ChapterView = ({ chapter, onComplete, onBack }) => {
                   <p className="text-sm text-silver-600">
                     - Processos: Alguns documentados, maioria ad-hoc
                     <br />- Dados: Isolados em 5 sistemas
-                    <br />- Adesão: CTO interessado, CEO cético
+                    <br />- Adesêo: CTO interessado, CEO cético
                     <br />- Sistemas: Automações básicas com Zapier
                   </p>
                 </div>
                 <select className="w-full p-3 border border-silver-300 rounded-lg">
-                  <option>Selecione sua recomendação...</option>
-                  <option>Nível 1: Pronto para Implementação</option>
-                  <option>Nível 2: Precisa de Preparação</option>
-                  <option>Nível 3: Requer Educação</option>
+                  <option>Selecione sua recomendaçêo...</option>
+                  <option>Nível 1: Pronto para Implementaçêo</option>
+                  <option>Nível 2: Precisa de Preparaçêo</option>
+                  <option>Nível 3: Requer Educaçêo</option>
                 </select>
               </div>
             )}
@@ -302,7 +302,7 @@ const ChapterView = ({ chapter, onComplete, onBack }) => {
 
         {/* Overview */}
         <div className="card mb-8">
-          <h3 className="text-xl font-bold text-navy-800 dark:text-white mb-4">Visão Geral</h3>
+          <h3 className="text-xl font-bold text-navy-800 dark:text-white mb-4">Visêo Geral</h3>
           <p className="text-silver-700 dark:text-gray-300 leading-relaxed">{chapter.overview}</p>
         </div>
 
@@ -474,7 +474,7 @@ const ChapterView = ({ chapter, onComplete, onBack }) => {
           <div className="card mb-8 bg-gradient-to-r from-purple-50 to-indigo-50 border-purple-200">
             <h3 className="text-xl font-bold text-purple-800 mb-4">
               <i className="fas fa-lightbulb mr-2"></i>
-              Reflexão
+              Reflexêo
             </h3>
             <p className="text-purple-700">{chapter.reflection}</p>
           </div>
@@ -560,7 +560,7 @@ const ChapterView = ({ chapter, onComplete, onBack }) => {
                 </div>
                 <div className="flex items-center">
                   <span className="text-sm text-silver-600 dark:text-gray-400 mr-3">
-                    {progress.quizScore > 0 ? `${progress.quizScore}%` : 'Não realizado'}
+                    {progress.quizScore > 0 ? `${progress.quizScore}%` : 'Nêo realizado'}
                   </span>
                   {progress.quizScore >= 80 ? (
                     <i className="fas fa-check-circle text-green-500"></i>

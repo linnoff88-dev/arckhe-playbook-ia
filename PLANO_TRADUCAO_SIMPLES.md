@@ -1,8 +1,8 @@
-# Plano de Tradução: Português Brasileiro (Apenas PT-BR)
+# Plano de Traduçêo: Português Brasileiro (Apenas PT-BR)
 
 ## 🎯 Objetivo
 
-Traduzir **100% da aplicação** para português brasileiro, substituindo todo o conteúdo em inglês.
+Traduzir **100% da aplicaçêo** para português brasileiro, substituindo todo o conteúdo em inglês.
 
 ---
 
@@ -14,12 +14,12 @@ Traduzir **100% da aplicação** para português brasileiro, substituindo todo o
 | `src/data/fullChapters.js` | 3.756 | Conteúdo completo dos 15 capítulos |
 | `src/components/*.jsx` | ~1.200 | Labels, botões, mensagens da UI |
 | `src/utils/storage.ts` | 547 | Achievements, mensagens |
-| `README.md` + docs | ~500 | Documentação |
+| `README.md` + docs | ~500 | Documentaçêo |
 | **TOTAL** | **~6.751 linhas** | |
 
 ---
 
-## 📝 Etapas de Execução
+## 📝 Etapas de Execuçêo
 
 ### **ETAPA 1: Conteúdo dos Capítulos** (Prioridade Alta)
 
@@ -73,17 +73,17 @@ Traduzir **100% da aplicação** para português brasileiro, substituindo todo o
 - [ ] `storage.ts` - Mensagens do sistema
 - [ ] `aiCoach.ts` - Contextos e prompts
 
-### **ETAPA 4: Documentação** (Prioridade Baixa)
+### **ETAPA 4: Documentaçêo** (Prioridade Baixa)
 
-- [ ] `README.md` - Traduzir documentação principal
+- [ ] `README.md` - Traduzir documentaçêo principal
 - [ ] `CLAUDE.md` - Atualizar instruções
 - [ ] `package.json` - Atualizar description
 
 ### **ETAPA 5: Testes e Deploy**
 
 - [ ] Build local: `npm run build`
-- [ ] Testar navegação completa
-- [ ] Verificar formatação markdown
+- [ ] Testar navegaçêo completa
+- [ ] Verificar formataçêo markdown
 - [ ] Testar exercícios e quizzes
 - [ ] Commit e push
 - [ ] Verificar deploy no GitHub Pages
@@ -94,22 +94,22 @@ Traduzir **100% da aplicação** para português brasileiro, substituindo todo o
 
 | Etapa | Tempo | Método |
 |-------|-------|--------|
-| 1.1 Metadados (chapters.js) | 2-3 horas | IA + revisão manual |
-| 1.2 Conteúdo completo (fullChapters.js) | 4-5 horas | IA + revisão manual |
+| 1.1 Metadados (chapters.js) | 2-3 horas | IA + revisêo manual |
+| 1.2 Conteúdo completo (fullChapters.js) | 4-5 horas | IA + revisêo manual |
 | 2. Interface UI | 1-2 horas | Manual (menos texto) |
 | 3. Storage/Sistema | 30 min | Manual |
-| 4. Documentação | 30 min | Manual |
+| 4. Documentaçêo | 30 min | Manual |
 | 5. Testes e Deploy | 1 hora | Manual |
 | **TOTAL** | **9-12 horas** | |
 
 ---
 
-## 🚀 Estratégia de Execução
+## 🚀 Estratégia de Execuçêo
 
-### Abordagem: **Tradução por IA + Revisão Manual**
+### Abordagem: **Traduçêo por IA + Revisêo Manual**
 
 1. **IA traduz** todo o conteúdo (~80% qualidade)
-2. **Revisão humana** de termos técnicos:
+2. **Revisêo humana** de termos técnicos:
    - AI → IA
    - Consulting → Consultoria
    - Framework → Framework (manter)
@@ -117,22 +117,22 @@ Traduzir **100% da aplicação** para português brasileiro, substituindo todo o
    - Stakeholder → Parte interessada / Stakeholder
    - ROI → ROI (manter sigla)
 
-### Ordem de Execução
+### Ordem de Execuçêo
 
 ```
-1º → chapters.js (metadados) - Base para navegação
+1º → chapters.js (metadados) - Base para navegaçêo
 2º → Dashboard + Navigation - Interface visível
 3º → fullChapters.js Caps 1-5 - Primeiros conteúdos
 4º → fullChapters.js Caps 6-10
 5º → fullChapters.js Caps 11-15
 6º → Componentes restantes
-7º → Storage + Documentação
+7º → Storage + Documentaçêo
 8º → Testes finais
 ```
 
 ---
 
-## 📌 Regras de Tradução
+## 📌 Regras de Traduçêo
 
 ### ✅ Traduzir:
 - Títulos, descrições, conteúdo educacional
@@ -140,14 +140,14 @@ Traduzir **100% da aplicação** para português brasileiro, substituindo todo o
 - Mensagens de erro/sucesso
 - Achievements
 
-### ❌ NÃO Traduzir:
+### ❌ NêO Traduzir:
 - Nomes próprios (Dr. Lutfiya Miller)
 - URLs e links
 - Código e comandos técnicos
 - Termos consagrados: "Playbook", "Framework", "Prompt"
 - IDs e chaves técnicas (`chapter-1`, `quiz-id`, etc.)
 
-### 🔄 Manter Formatação:
+### 🔄 Manter Formataçêo:
 - Markdown: `**negrito**`, `*itálico*`, `### títulos`
 - Listas: `- item`, `- [ ] checklist`
 - Callouts: `🎓`, `🔧`, `⚠️`, `💎`
@@ -158,8 +158,8 @@ Traduzir **100% da aplicação** para português brasileiro, substituindo todo o
 ## ✅ Critérios de Sucesso
 
 - [ ] 100% do conteúdo em português
-- [ ] Zero erros de renderização
-- [ ] Formatação markdown preservada
+- [ ] Zero erros de renderizaçêo
+- [ ] Formataçêo markdown preservada
 - [ ] Quizzes funcionando
 - [ ] Exercícios funcionando
 - [ ] Build sem erros
@@ -171,7 +171,7 @@ Traduzir **100% da aplicação** para português brasileiro, substituindo todo o
 
 ### Agora:
 1. ✅ Plano aprovado
-2. ⏳ Começar tradução de `chapters.js`
+2. ⏳ Começar traduçêo de `chapters.js`
 3. ⏳ Traduzir componentes principais
 
 ### Depois:
@@ -190,9 +190,9 @@ Traduzir **100% da aplicação** para português brasileiro, substituindo todo o
 - **Lote 4**: fullChapters caps 6-10
 - **Lote 5**: fullChapters caps 11-15
 - **Lote 6**: Componentes restantes
-- **Lote 7**: Finalização
+- **Lote 7**: Finalizaçêo
 
-**Commit após cada lote** para não perder progresso!
+**Commit após cada lote** para nêo perder progresso!
 
 ---
 
