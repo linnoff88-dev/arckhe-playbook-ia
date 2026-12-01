@@ -195,8 +195,8 @@ dist/assets/index-DsyMIgFu.js   531.47 kB │ gzip: 178.90 kB
 
 ## 📱 URLs
 
-- **Repositório:** https://github.com/linnoff88-dev/Playbook-IA
-- **GitHub Pages:** https://linnoff88-dev.github.io/arckhe-/
+- **Repositório:** https://github.com/linnoff88-dev/arckhe-Playbook-IA
+- **GitHub Pages:** https://linnoff88-dev.github.io/arckhe-Playbook-IA/arckhe-/
 - **Branch:** main
 
 ---
@@ -223,7 +223,7 @@ npm run preview
 ```
 
 ### Para Usuários Finais
-Acesse: **https://linnoff88-dev.github.io/arckhe-/**
+Acesse: **https://linnoff88-dev.github.io/arckhe-Playbook-IA/arckhe-/**
 
 ---
 
