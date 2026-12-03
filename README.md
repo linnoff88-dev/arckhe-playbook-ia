@@ -1,4 +1,4 @@
-[![arckhe-Playbook-IA — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-Playbook-IA/)
+[![arckhe-playbook-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-playbook-ia/)
 
 # AI Consulting Playbook - Plataforma de Aprendizado Interativa
 
